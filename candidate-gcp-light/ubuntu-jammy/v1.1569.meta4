@@ -1,0 +1,13 @@
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="light-bosh-stemcell-1.1569-google-kvm-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">3a000830b265f5a91bf70ff131a2913038ed03b6c2097387418731f82e8015132933cbe29804b97d3dee573bad6eb16e9b99c7a7501ab54d19d8037fa5f398a4</hash>
+    <hash type="sha-256">c83502525e2d460505aa6eecc7eb215cb770de7eb78ba5965f9e3b9f471a07c6</hash>
+    <hash type="sha-1">9fdf9b21bb6a12a6998d0c920c37546e263c2d89</hash>
+    <hash type="md5">99dfe6843b79416ea2cce22e887738b6</hash>
+    <size>13635452</size>
+    <url>https://storage.googleapis.com/bosh-gce-light-stemcells-candidate/1.1569/light-bosh-stemcell-1.1569-google-kvm-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1569</version>
+  </file>
+  <generator>metalink-repository-resource/0.0.0</generator>
+  <published>2026-12-12T13:51:48.678786505Z</published>
+</metalink>
