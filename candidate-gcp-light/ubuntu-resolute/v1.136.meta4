@@ -1,0 +1,13 @@
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="light-bosh-stemcell-1.136-google-kvm-ubuntu-resolute.tgz">
+    <hash type="sha-512">69b8c0eebeda3df2839044026eac111cda5f81e7f80c5760f9677a92a9444084b8cb3f0b7c89c3fbff50a09e828f81f03397db4417538881317f441ab296978d</hash>
+    <hash type="sha-256">67effb8a8fd71fdffd0a247c91521a2767888d7ef1c667e256f652055e40ec13</hash>
+    <hash type="sha-1">205dd26d6d23fd081155bf1f04cc5c95c228bc6e</hash>
+    <hash type="md5">892d4fba44d5d99533b1633e36252f60</hash>
+    <size>11728388</size>
+    <url>https://storage.googleapis.com/bosh-gce-light-stemcells-candidate/1.136/light-bosh-stemcell-1.136-google-kvm-ubuntu-resolute.tgz</url>
+    <version>1.136</version>
+  </file>
+  <generator>metalink-repository-resource/0.0.0</generator>
+  <published>2026-12-19T00:02:42.635918248Z</published>
+</metalink>
