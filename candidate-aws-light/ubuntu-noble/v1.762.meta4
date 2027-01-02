@@ -1,0 +1,13 @@
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="light-bosh-stemcell-1.762-aws-xen-hvm-ubuntu-noble.tgz">
+    <hash type="sha-512">265b6f245a078fffe6ef84c04a9eb6cea6059c287eea96ed0532076926b16770195b154dd9f03bb99eeb5ab8e0f2b4237c1f38e820935c8a61b8162e4cd126a1</hash>
+    <hash type="sha-256">11826d6083e5574999407a3d8193b083d8dfe965d897091d1282a70f1b07d092</hash>
+    <hash type="sha-1">dc57b6cf0b3b4932f03aaa21d556dedfeb2e46ee</hash>
+    <hash type="md5">b95612b3db4648f569191bcf1e707183</hash>
+    <size>14285836</size>
+    <url>https://storage.googleapis.com/bosh-aws-light-stemcells-candidate/1.762/light-bosh-stemcell-1.762-aws-xen-hvm-ubuntu-noble.tgz</url>
+    <version>1.762</version>
+  </file>
+  <generator>metalink-repository-resource/0.0.0</generator>
+  <published>2027-01-02T17:54:45.324991092Z</published>
+</metalink>
